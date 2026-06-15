@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">MyPortfolio</div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button id="theme-toggle">🌙</button>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+                <h1>Hello, I'm <span>Web Developer</span></h1>
+
+                <p>
+                    Creating modern, responsive and user-friendly
+                    websites using HTML5, CSS3 and JavaScript.
+                </p>
+
+                <a href="#projects" class="btn">View Projects</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/portfolio.png" alt="Portfolio">
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section id="about" class="card">
+            <h2>About Me</h2>
+
+            <p>
+                I am a passionate front-end developer focused on building
+                responsive and visually appealing websites. I enjoy
+                creating clean user interfaces and modern web experiences.
+            </p>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="card">
+            <h2>Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-box">HTML5</div>
+                <div class="skill-box">CSS3</div>
+                <div class="skill-box">JavaScript</div>
+                <div class="skill-box">Responsive Design</div>
+                <div class="skill-box">CSS Grid</div>
+                <div class="skill-box">Flexbox</div>
+
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="card">
+
+            <h2>Projects</h2>
+
+            <div class="projects-grid">
+
+                <article class="project">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        Responsive portfolio website built using
+                        HTML, CSS and JavaScript.
+                    </p>
+                </article>
+
+                <article class="project">
+                    <h3>E-Commerce UI</h3>
+                    <p>
+                        Modern shopping website interface with
+                        responsive layouts.
+                    </p>
+                </article>
+
+                <article class="project">
+                    <h3>Dashboard Design</h3>
+                    <p>
+                        Interactive admin dashboard using CSS Grid
+                        and Flexbox.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="card">
+
+            <h2>Contact</h2>
+
+            <form class="contact-form">
+
+                <input type="text" placeholder="Your Name">
+
+                <input type="email" placeholder="Your Email">
+
+                <textarea rows="5" placeholder="Your Message"></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Portfolio | All Rights Reserved</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
